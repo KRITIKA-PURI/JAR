@@ -1,0 +1,30 @@
+/* Dashboard styling: kept small, mostly the default JavaFX "Modena" theme. */
+
+.root {
+    -fx-font-size: 13px;
+}
+
+.hint {
+    -fx-text-fill: #666666;
+    -fx-font-size: 12px;
+}
+
+.caption {
+    -fx-text-fill: #666666;
+    -fx-font-size: 11px;
+}
+
+.value {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.problem {
+    -fx-text-fill: #c0392b;
+}
+
+/* Accepted = green, rejected = red, on both charts. */
+.default-color0.chart-series-line { -fx-stroke: #2e8b57; -fx-stroke-width: 2px; }
+.default-color1.chart-series-line { -fx-stroke: #d64541; -fx-stroke-width: 2px; }
+.default-color0.chart-legend-item-symbol { -fx-background-color: #2e8b57; }
+.default-color1.chart-legend-item-symbol { -fx-background-color: #d64541; }
